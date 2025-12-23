@@ -9,6 +9,10 @@ import org.springframework.web.bind.annotation.RestController;
 		 public String CreateUser() {
 			   return "User is Created";
 			}
+		 @GetMapping("/helloInd")
+		 public String CreateUser() {
+			   return "UserInd is Created";
+			}
 		 
 	
 	}
